@@ -1,3 +1,7 @@
+## 1.0.1
+
+* Lower minimum Dart SDK to 3.4.0 for wider compatibility
+
 ## 1.0.0
 
 * Initial release

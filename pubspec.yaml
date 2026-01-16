@@ -1,6 +1,6 @@
 name: file_access_settings_return
 description: "A lightweight Flutter plugin that helps Android apps return to the foreground after users complete file access authorization in system settings."
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/zhwIdea/file_access_settings_return
 repository: https://github.com/zhwIdea/file_access_settings_return
 issue_tracker: https://github.com/zhwIdea/file_access_settings_return/issues
@@ -11,7 +11,7 @@ topics:
   - storage
 
 environment:
-  sdk: ^3.9.0
+  sdk: ^3.4.0
   flutter: '>=3.3.0'
 
 dependencies:
